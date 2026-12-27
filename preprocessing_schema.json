@@ -1,0 +1,28 @@
+{
+  "model_version": "v1.0-xgb",
+  "feature_order": [
+    "Type",
+    "Air_temperature_K",
+    "Process_temperature_K",
+    "Rotational_speed_rpm",
+    "Torque_Nm",
+    "Tool_wear_min"
+  ],
+  "type_mapping": {
+    "L": 0,
+    "M": 1,
+    "H": 2
+  },
+  "units": {
+    "Type": "category (L, M, H)",
+    "Air_temperature_K": "Kelvin",
+    "Process_temperature_K": "Kelvin",
+    "Rotational_speed_rpm": "rpm",
+    "Torque_Nm": "Nm",
+    "Tool_wear_min": "minutes"
+  },
+  "target": "Machine_failure",
+  "split_seed": 42,
+  "split_ratios": "70/15/15 stratified",
+  "classification_threshold": 0.5
+}

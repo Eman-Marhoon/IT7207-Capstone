@@ -1,0 +1,26 @@
+{
+  "correct_count_shown": 6,
+  "error_count_shown": 4,
+  "errors": [
+    {
+      "Machine_failure": 0,
+      "prob_failure": 0.7633178234100342,
+      "pred": 1
+    },
+    {
+      "Machine_failure": 1,
+      "prob_failure": 0.17063628137111664,
+      "pred": 0
+    },
+    {
+      "Machine_failure": 0,
+      "prob_failure": 0.6557190418243408,
+      "pred": 1
+    },
+    {
+      "Machine_failure": 1,
+      "prob_failure": 0.0013266298919916153,
+      "pred": 0
+    }
+  ]
+}
