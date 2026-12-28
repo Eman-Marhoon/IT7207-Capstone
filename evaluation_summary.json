@@ -1,9 +1,9 @@
 {
   "selected_model": "v2_depth6",
   "threshold": 0.5,
-  "v1_train_seconds": 221.72,
-  "v2_train_seconds": 221.7,
-  "batch_inference_seconds": 272.16,
+  "v1_train_seconds": 191.83,
+  "v2_train_seconds": 221.69,
+  "batch_inference_seconds": 272.08,
   "test_rows": 1500,
   "accuracy": 0.9806666666666667,
   "precision_cls1": 0.6964285714285714,
