@@ -1,5 +1,7 @@
 {
-  "model_version": "v1.0-xgb",
+  "model_version": "v2_depth6",
+  "model_file": "model.tar.gz",
+  "model_sha256": "09e9c4da22b6634574f22e7191f95c24e9b4cc2d0b5ac4323583e04ab55e9550",
   "feature_order": [
     "Type",
     "Air_temperature_K",

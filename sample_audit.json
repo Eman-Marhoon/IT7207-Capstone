@@ -1,25 +1,105 @@
 {
-  "correct_count_shown": 6,
-  "error_count_shown": 4,
-  "errors": [
+  "correct": [
     {
-      "Machine_failure": 0,
-      "prob_failure": 0.7633178234100342,
+      "test_row": 35,
+      "Type": "L",
+      "Rotational_speed_rpm": 2737,
+      "Torque_Nm": 8.8,
+      "Tool_wear_min": 142,
+      "actual": 1,
+      "score": 0.9996694326400757,
       "pred": 1
     },
     {
-      "Machine_failure": 1,
-      "prob_failure": 0.17063628137111664,
+      "test_row": 49,
+      "Type": "H",
+      "Rotational_speed_rpm": 1366,
+      "Torque_Nm": 48.4,
+      "Tool_wear_min": 130,
+      "actual": 1,
+      "score": 0.9836660623550415,
+      "pred": 1
+    },
+    {
+      "test_row": 104,
+      "Type": "L",
+      "Rotational_speed_rpm": 1372,
+      "Torque_Nm": 55.6,
+      "Tool_wear_min": 215,
+      "actual": 1,
+      "score": 0.9978796243667603,
+      "pred": 1
+    },
+    {
+      "test_row": 0,
+      "Type": "L",
+      "Rotational_speed_rpm": 1557,
+      "Torque_Nm": 36.0,
+      "Tool_wear_min": 56,
+      "actual": 0,
+      "score": 2.0488649170147255e-05,
       "pred": 0
     },
     {
-      "Machine_failure": 0,
-      "prob_failure": 0.6557190418243408,
+      "test_row": 1,
+      "Type": "M",
+      "Rotational_speed_rpm": 1559,
+      "Torque_Nm": 35.2,
+      "Tool_wear_min": 127,
+      "actual": 0,
+      "score": 1.581361357239075e-05,
+      "pred": 0
+    },
+    {
+      "test_row": 2,
+      "Type": "L",
+      "Rotational_speed_rpm": 1549,
+      "Torque_Nm": 38.5,
+      "Tool_wear_min": 81,
+      "actual": 0,
+      "score": 0.0005494514480233192,
+      "pred": 0
+    }
+  ],
+  "errors": [
+    {
+      "test_row": 156,
+      "Type": "M",
+      "Rotational_speed_rpm": 1386,
+      "Torque_Nm": 48.2,
+      "Tool_wear_min": 225,
+      "actual": 0,
+      "score": 0.7633178234100342,
       "pred": 1
     },
     {
-      "Machine_failure": 1,
-      "prob_failure": 0.0013266298919916153,
+      "test_row": 170,
+      "Type": "H",
+      "Rotational_speed_rpm": 1371,
+      "Torque_Nm": 54.6,
+      "Tool_wear_min": 112,
+      "actual": 1,
+      "score": 0.17063628137111664,
+      "pred": 0
+    },
+    {
+      "test_row": 242,
+      "Type": "L",
+      "Rotational_speed_rpm": 1530,
+      "Torque_Nm": 34.8,
+      "Tool_wear_min": 211,
+      "actual": 0,
+      "score": 0.6557190418243408,
+      "pred": 1
+    },
+    {
+      "test_row": 361,
+      "Type": "M",
+      "Rotational_speed_rpm": 1416,
+      "Torque_Nm": 38.2,
+      "Tool_wear_min": 198,
+      "actual": 1,
+      "score": 0.0013266298919916153,
       "pred": 0
     }
   ]

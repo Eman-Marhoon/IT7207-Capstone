@@ -1,0 +1,24 @@
+[
+  {
+    "model": "v1_base",
+    "max_depth": 4,
+    "precision": 0.5493,
+    "recall": 0.7647,
+    "f1": 0.6393,
+    "TN": 1417,
+    "FP": 32,
+    "FN": 12,
+    "TP": 39
+  },
+  {
+    "model": "v2_depth6",
+    "max_depth": 6,
+    "precision": 0.7037,
+    "recall": 0.7451,
+    "f1": 0.7238,
+    "TN": 1433,
+    "FP": 16,
+    "FN": 13,
+    "TP": 38
+  }
+]
